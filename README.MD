@@ -121,9 +121,21 @@ streamlit run app.py
 
 ---
 
+## Live Demo
+
+https://suicidal-tendency-detection.streamlit.app/
+
+---
+
 ## Application Preview
 
-> Add screenshots of the Streamlit application after deployment.
+### Home Page
+
+![Home Page](images/home.png)
+
+### Prediction Result
+
+![Prediction Result](images/prediction.png)
 
 ---
 
