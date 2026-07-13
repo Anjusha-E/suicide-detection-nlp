@@ -1,14 +1,15 @@
-# 🧠 Suicidal Tendency Detection using Natural Language Processing (NLP) and Machine Learning
+# Suicidal Tendency Detection using Natural Language Processing (NLP) and Machine Learning
 
-## 📖 Overview
+## Overview
 
 This project is an end-to-end Natural Language Processing (NLP) application developed to identify language patterns associated with suicidal tendencies from textual data. The application preprocesses text using NLP techniques, converts the processed text into numerical features using TF-IDF (Term Frequency-Inverse Document Frequency), and classifies the input using machine learning models.
 
 Multiple classification algorithms were trained and evaluated to identify the best-performing model. The final model was integrated into a Streamlit web application, allowing users to enter text and receive real-time predictions through an interactive interface.
 
+
 ---
 
-## ✨ Features
+## Features
 
 * Text preprocessing using NLTK
 * Feature extraction using TF-IDF
@@ -19,7 +20,7 @@ Multiple classification algorithms were trained and evaluated to identify the be
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * Streamlit
@@ -31,7 +32,7 @@ Multiple classification algorithms were trained and evaluated to identify the be
 
 ---
 
-## 🤖 Machine Learning Models
+## Machine Learning Models
 
 The following machine learning models were trained and evaluated:
 
@@ -49,7 +50,7 @@ The following machine learning models were trained and evaluated:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 NLP_PROJECT/
@@ -72,12 +73,12 @@ NLP_PROJECT/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### Clone the repository
 
 ```bash
-git clone https://github.com/Anjusha-E/suicide-detection-nlp.git
+git clone 
 ```
 
 ### Navigate to the project directory
@@ -100,7 +101,7 @@ streamlit run app.py
 
 ---
 
-## 🚀 Application Workflow
+## Application Workflow
 
 1. Enter text into the application.
 2. The text is preprocessed using NLP techniques.
@@ -110,23 +111,23 @@ streamlit run app.py
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
-| Model                                          | Accuracy   |
-| ---------------------------------------------- | ---------- |
-| Multinomial Naive Bayes                        | 89.74%     |
-| Logistic Regression                            | 93.38%     |
+| Model                                          |   Accuracy |
+| ---------------------------------------------- | ---------: |
+| Multinomial Naive Bayes                        |     89.74% |
+| Logistic Regression                            |     93.38% |
 | **Linear Support Vector Machine (Linear SVM)** | **93.52%** |
 
 ---
 
-## 📷 Application Preview
+## Application Preview
 
-> Screenshots of the Streamlit application after deployment.
+> Add screenshots of the Streamlit application after deployment.
 
 ---
 
-## 🌱 Future Enhancements
+## Future Enhancements
 
 * Improve text preprocessing techniques.
 * Experiment with transformer-based models such as BERT.
@@ -136,7 +137,7 @@ streamlit run app.py
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Anjusha E**
 
